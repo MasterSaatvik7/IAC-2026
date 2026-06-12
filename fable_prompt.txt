@@ -1,0 +1,12 @@
+You are working as a Senior Data Engineer assigned to construct a dataset for heliophysics reseach.
+Make a python code for dataset construction as per the following requirements, use comments to seperate each step in the code so that it can be run in google colab.
+Read the abstract "solar_forecasting_ml.pdf" to understand the requirements.
+Im using SDOMLv2 dataset (https://sdoml.github.io/#/) refer its official ipynb "sdoml_dataset_colab_aws(SDOMLv2 Github Material).ipynb" from (https://colab.research.google.com/github/spaceml-org/helionb-sdoml/blob/main/notebooks/01_sdoml_dataset_2018/sdoml_dataset_colab_aws.ipynb)
+for data extraction ideas.
+I've also prepared another data extractor ipynb which is partially working "sdoml_explorer (2).ipynb", from my notebook use the following links:
+AIA_ZARR_PATH = 's3://gov-nasa-hdrl-data1/contrib/fdl-sdoml/fdl-sdoml-v2/sdomlv2.zarr/'
+HMI_ZARR_PATH = 's3://gov-nasa-hdrl-data1/contrib/fdl-sdoml/fdl-sdoml-v2/sdomlv2_hmi.zarr/'
+I only want to work with AIA and HMI data, do not use EVE data.
+I've also attached my expected plan of data construction in "Dataset Making plan.pdf" 
+In the end i require 2 dataset usable for machine learning, 1st dataset will be as per the requirements of the abstract and the 2nd data will be for construction of a 
+video diffusion model in order to make solar visualisation from an image to upto 48 hours as per abstract.
